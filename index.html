@@ -222,7 +222,24 @@
   <section id="contacto" class="cta-final">
     <h2>Comienza tu lectura hoy</h2>
     <p>Una compra, lecturas ilimitadas, para siempre.</p>
-    <a href="mailto:contacto@astrotarot.ai?subject=Quiero%20AstroTarot%20AI" class="btn btn-primary btn-lg">✉️ Escríbenos para comprar</a>
+
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/mykapqog" method="POST">
+      <input type="hidden" name="_subject" value="Nueva consulta - AstroTarot AI" />
+      <div class="form-row">
+        <input type="text" name="nombre" placeholder="Tu nombre" required />
+        <input type="email" name="email" placeholder="Tu email" required />
+      </div>
+      <select name="plan">
+        <option value="">¿Qué plan te interesa? (opcional)</option>
+        <option value="Básico ($7.99)">Básico ($7.99)</option>
+        <option value="Pro ($12.99)">Pro ($12.99)</option>
+        <option value="No estoy seguro">No estoy seguro / quiero más info</option>
+      </select>
+      <textarea name="mensaje" rows="3" placeholder="Cuéntanos qué te gustaría saber (opcional)"></textarea>
+      <button type="submit" class="btn btn-primary btn-lg btn-block">✉️ Quiero AstroTarot AI</button>
+    </form>
+
+    <p id="form-status" class="form-status" hidden></p>
   </section>
 
   <!-- Footer -->
